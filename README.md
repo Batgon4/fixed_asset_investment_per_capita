@@ -1,0 +1,1 @@
+# fixed_asset_investment_per_capita
